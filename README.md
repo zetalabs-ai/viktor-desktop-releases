@@ -2,16 +2,16 @@
 
 This repository hosts release artifacts only (GitHub Releases); no source code lives here.
 
-Current version: **0.1.5758**, published 2026-12-02 14:03 UTC from [`zetalabs-ai/zeta`](https://github.com/zetalabs-ai/zeta) run [#5758](https://github.com/zetalabs-ai/zeta/actions/runs/46895470312).
+Current version: **0.1.5862**, published 2026-12-03 02:45 UTC from [`zetalabs-ai/zeta`](https://github.com/zetalabs-ai/zeta) run [#5862](https://github.com/zetalabs-ai/zeta/actions/runs/47020033364).
 
 ## Install
 
 | Platform | Download |
 | --- | --- |
-| macOS (Apple Silicon) | [Viktor.dmg](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5758/Viktor_0.1.5758_aarch64.dmg) |
-| macOS (Intel) | [Viktor.dmg](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5758/Viktor_0.1.5758_x64.dmg) |
-| Windows (x64) | [Viktor setup.exe](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5758/Viktor_0.1.5758_x64-setup.exe) |
-| Linux | [AppImage](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5758/Viktor_0.1.5758_amd64.AppImage) · [deb](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5758/Viktor_0.1.5758_amd64.deb) · [rpm](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5758/Viktor-0.1.5758-1.x86_64.rpm) |
+| macOS (Apple Silicon) | [Viktor.dmg](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5862/Viktor_0.1.5862_aarch64.dmg) |
+| macOS (Intel) | [Viktor.dmg](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5862/Viktor_0.1.5862_x64.dmg) |
+| Windows (x64) | [Viktor setup.exe](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5862/Viktor_0.1.5862_x64-setup.exe) |
+| Linux | [AppImage](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5862/Viktor_0.1.5862_amd64.AppImage) · [deb](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5862/Viktor_0.1.5862_amd64.deb) · [rpm](https://github.com/zetalabs-ai/viktor-desktop-releases/releases/download/desktop-v0.1.5862/Viktor-0.1.5862-1.x86_64.rpm) |
 
 After installing, the app keeps itself up to date — macOS, Windows, and the Linux AppImage and deb self-update; rpm installs do not.
 
